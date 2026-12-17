@@ -1,0 +1,5 @@
+submission_id,stage1_n,stage2_n,missing_s1_cases,missing_s2_cases,note
+20,4,4,Case_5,Case_5,Missing data
+21,5,0,None,"Case_1,Case_2,Case_3,Case_4,Case_5",Missing data
+24,5,1,None,"Case_2,Case_3,Case_4,Case_5",Missing data
+34,5,5,None,None,Excluded in QC (sac discrepancy)
