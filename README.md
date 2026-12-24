@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1499996967.svg)](https://doi.org/10.5281/zenodo.25588325)
 # 🧠 Metric-Specific Effects of Parent-Artery Normalization in Intracranial Aneurysm CFD
 
 > **A Two-Part Mixed-Effects and Exact $2^8$ REML-Shapley Re-analysis of the 2015 International Aneurysm CFD Challenge**
