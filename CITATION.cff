@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Metric-Specific Effects of Parent-Artery Normalization in Intracranial Aneurysm CFD: Two-Part Mixed-Effects and REML-Shapley Re-analysis"
+authors:
+  - family-names: Yu
+    given-names: Dengtao
+    orcid: "https://orcid.org/0009-0000-6647-8371"
+version: "1.0.0"
+date-released: 2026-12-24
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25588326
+keywords:
+  - aneurysm
+  - computational fluid dynamics
+  - uncertainty quantification
+  - dispersion
